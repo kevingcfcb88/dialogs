@@ -1,0 +1,240 @@
+.dialog-practice {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 900px;
+  margin: 0 auto;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.practice-header {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.practice-header h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #11998e 0%, #38ef7d 100%);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.practice-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  color: white;
+  text-align: center;
+}
+
+.speaker-section {
+  margin-bottom: 2rem;
+}
+
+.speaker-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.subtitle {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  max-width: 500px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.scene-name {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0.5rem;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.user-speaking,
+.other-speaking {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.instruction {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.instruction strong {
+  color: #11998e;
+}
+
+.timer-display {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #11998e;
+  margin: 1rem 0 1rem 0;
+}
+
+.line-text {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  max-width: 500px;
+}
+
+.btn-done {
+  margin-top: 1rem;
+}
+
+.btn-ready {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.btn-ready:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.speaking,
+.waiting {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+  opacity: 0.9;
+}
+
+.practice-controls {
+  margin-top: 2rem;
+}
+
+.practice-controls label {
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.practice-controls label:hover {
+  opacity: 1;
+}
+
+.practice-controls input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.speed-control {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+  color: white;
+  opacity: 0.9;
+}
+
+.speed-control label {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.speed-control input[type="range"] {
+  width: 120px;
+  cursor: pointer;
+}
+
+.speed-value {
+  min-width: 40px;
+  font-weight: 600;
+}
+
+.no-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .practice-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .practice-content {
+    padding: 2rem 1rem;
+  }
+
+  .speaker-name {
+    font-size: 1.5rem;
+  }
+
+  .btn-done,
+  .btn-stop {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+  }
+}
