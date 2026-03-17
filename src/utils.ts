@@ -8,11 +8,11 @@ Student 3: Yes, it looks wonderful! I am from China and I really enjoy learning 
 Student 4: Hello everyone! I am from Mexico, and in my country we also love to share meals with friends and family. We eat many tasty foods like tacos, rice, beans, and soup. Sometimes we use tortillas to hold the food, so we don't always need forks.
 Student 5: And I am from Italy! In my country we eat pasta, pizza, bread, and many delicious sauces. Food is very important for our families because we love sitting together, talking, laughing, and enjoying long meals together.
 [Scene 2 - Looking for Utensils]
-Student 2: Wait a minute...Iam looking around the table, but I don't see any forks or knives. Are they in the kitchen or maybe in a drawer somewhere?
+Student 2: Wait a minute...I am looking around the table, but I don't see any forks or knives. Are they in the kitchen or maybe in a drawer somewhere?
 Student 3: I was thinking the same thing. I don't see chopsticks either. In my house we always use chopsticks when we eat rice or noodles, so this feels a little strange to me.
 Student 4: In Mexico we usually use spoons or forks, especially when we eat rice or soup. I am looking everywhere on the table, but I really cannot find anything.
 Student 5: In Italy we almost always use a fork, especially when we eat pasta. I think my fork is missing today, and I don't know how I will eat spaghetti without it!
-Student 1: (smiling) That is because in India we usually eat with our hands. We use our fingers like a spoon and gently pick up the food. It is a very common tradition in many homes.
+Student 1: That is because in India we usually eat with our hands. We use our fingers like a spoon and gently pick up the food. It is a very common tradition in many homes.
 Student 2: Really? With our hands? That sounds very interesting... but also a little scary for me. I hope I don't drop everything on the table.
 Student 3: 1 have always used chopsticks to eat my food. Using my hands feels very new and unusual to me, but I am willing to try it.
 Student 4: 1 am a little nervous. What if the rice falls everywhere? My mom always tells me to be careful at the table.
@@ -24,17 +24,17 @@ Student 2: Okay, I will try carefully. Hmm... this is harder than I thought. The
 Student 3: Let me try too. Oh no! My rice didn't go to my mouth... it went back to the table. I think the rice wants to stay on the plate!
 Student 4: Wait, I think I can do it.. oh... never mind. Now the rice is on the floor. I think the rice likes the floor more than my mouth.
 Student 5: Look at us! We are trying so hard to eat lunch, but we are making a big mess everywhere.
-Student 1: (laughing) It's okay! Everyone makes mistakes the first time. When I was little, I dropped food many times too.
+Student 1: It's okay! Everyone makes mistakes the first time. When I was little, I dropped food many times too.
 Student 2: Let me try again slowly. I will take only a little rice this time and concentrate very carefully.
 Student 3: Hey! I did it! I finally ate the rice with my hand without dropping it. I feel very proud right now.
 Student 4: Wow, you are learning fast. Let me try again too. This time I will be very careful.
 Student 5: Oh! I did it as well! This is actually fun. I think I am starting to understand how it works.
 [Scene 4 - Funny Moments at the Table]
 Student 2: Oh no... I think I took too much food this time. My mouth is very full and I cannot talk very well.
-Student 3: (laughing) Your cheeks look like a hamster storing food for the winter!
+Student 3: Your cheeks look like a hamster storing food for the winter!
 Student 4: Careful! If you laugh too much, the rice might fly across the table and land on someone else's plate.
 Student 5: Imagine if the rice starts flying like tiny rockets all over the room!
-Student 1: (laughing) That would be a very strange lunch, and we would have to clean the whole room afterward.
+Student 1: That would be a very strange lunch, and we would have to clean the whole room afterward.
 Student 2: 1 am trying to eat slowly now, but the food is so delicious that I want to try everything on the table
 Student 3: Yes, it really tastes great. I like the spices and the different flavors in each dish.
 Student 4: This bread reminds me a little of tortillas in Mexico. It feels familiar, but also a little different.

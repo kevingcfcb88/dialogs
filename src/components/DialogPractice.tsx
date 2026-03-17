@@ -147,14 +147,14 @@ export default function DialogPractice({
   }, [hasStartedSpeaking]);
 
   const handleUserDone = () => {
-    if (currentSpeakerId === null || !currentLine) return;
+    if (currentLine === null) return;
 
     // Stop any lingering speech from previous character
     stopSpeech();
     
     const duration = Date.now() - startTimeRef.current;
     const result: RoundResult = {
-      characterId: currentSpeakerId,
+      characterId: currentLine.characterId,
       lineIndex: currentLineIndex,
       duration,
       timestamp: new Date(),
