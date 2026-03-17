@@ -81,6 +81,7 @@ function App() {
         {appState.screen === 'results' && (
           <ResultsScreen 
             results={appState.results}
+            dialog={appState.dialog}
             onPracticeAgain={() => setAppState({ screen: 'dialogSelect' })}
           />
         )}

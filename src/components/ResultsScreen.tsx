@@ -1,12 +1,24 @@
-import type { RoundResult } from '../types';
+import type { RoundResult, SavedDialog } from '../types';
 import './ResultsScreen.css';
 
 interface ResultsScreenProps {
   results: RoundResult[];
+  dialog: SavedDialog;
   onPracticeAgain: () => void;
 }
 
-export default function ResultsScreen({ results, onPracticeAgain }: ResultsScreenProps) {
+export default function ResultsScreen({ results, dialog, onPracticeAgain }: ResultsScreenProps) {
+  // Get character name by ID
+  const getCharacterName = (characterId: number): string => {
+    for (const scene of dialog.scenes) {
+      const character = scene.characters.find(c => c.id === characterId);
+      if (character) {
+        return character.name;
+      }
+    }
+    return `Character ${characterId + 1}`;
+  };
+
   const formatTime = (ms: number) => {
     const seconds = Math.round(ms / 1000);
     return `${seconds}s`;
@@ -63,7 +75,7 @@ export default function ResultsScreen({ results, onPracticeAgain }: ResultsScree
             const charAvg = Math.round(charTotal / charResults.length);
             return (
               <div key={charId} className="character-results">
-                <strong>Character {charId}</strong>
+                <strong>{getCharacterName(charId)}</strong>
                 <ul>
                   <li>{charResults.length} lines</li>
                   <li>Total: {formatTime(charTotal)}</li>
@@ -88,7 +100,7 @@ export default function ResultsScreen({ results, onPracticeAgain }: ResultsScree
             {results.map((result, index) => (
               <tr key={index}>
                 <td>#{result.lineIndex + 1}</td>
-                <td>Character {result.characterId}</td>
+                <td>{getCharacterName(result.characterId)}</td>
                 <td>{formatTime(result.duration)}</td>
               </tr>
             ))}

@@ -14,8 +14,8 @@ Student 4: In Mexico we usually use spoons or forks, especially when we eat rice
 Student 5: In Italy we almost always use a fork, especially when we eat pasta. I think my fork is missing today, and I don't know how I will eat spaghetti without it!
 Student 1: That is because in India we usually eat with our hands. We use our fingers like a spoon and gently pick up the food. It is a very common tradition in many homes.
 Student 2: Really? With our hands? That sounds very interesting... but also a little scary for me. I hope I don't drop everything on the table.
-Student 3: 1 have always used chopsticks to eat my food. Using my hands feels very new and unusual to me, but I am willing to try it.
-Student 4: 1 am a little nervous. What if the rice falls everywhere? My mom always tells me to be careful at the table.
+Student 3: I have always used chopsticks to eat my food. Using my hands feels very new and unusual to me, but I am willing to try it.
+Student 4: I am a little nervous. What if the rice falls everywhere? My mom always tells me to be careful at the table.
 Student 5: And what if I drop food on my shirt? If my mom sees that, she will definitely ask many questions!
 Student 1: Don't worry, everyone. I will show you how to do it step by step. After a little practice, you will see that it is not so difficult.
 [Scene 3 - Learning the New Way]
@@ -35,7 +35,7 @@ Student 3: Your cheeks look like a hamster storing food for the winter!
 Student 4: Careful! If you laugh too much, the rice might fly across the table and land on someone else's plate.
 Student 5: Imagine if the rice starts flying like tiny rockets all over the room!
 Student 1: That would be a very strange lunch, and we would have to clean the whole room afterward.
-Student 2: 1 am trying to eat slowly now, but the food is so delicious that I want to try everything on the table
+Student 2: I am trying to eat slowly now, but the food is so delicious that I want to try everything on the table
 Student 3: Yes, it really tastes great. I like the spices and the different flavors in each dish.
 Student 4: This bread reminds me a little of tortillas in Mexico. It feels familiar, but also a little different.
 Student 5: And the spices are very interesting. In Italy we also love strong flavors in our food.
@@ -59,7 +59,7 @@ Student 5: And some people use their hands, like in India.
 Student 1: But the most important thing is sharing food and enjoying time with friends.
 Student 2: Thank you for inviting us to your house and teaching us something new.
 Student 3: Today was fun and very interesting.
-Student 4: 1 leamed something about another culture.
+Student 4: I learned something about another culture.
 Student 5: And I also laughed a lot during lunch.
 All: Let's enjoy food together and leam from each other!`;
 
