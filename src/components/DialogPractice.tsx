@@ -47,7 +47,7 @@ export default function DialogPractice({
   const currentChar = currentLine 
     ? dialog.scenes.flatMap(s => s.characters).find(c => c.id === currentLine.characterId)
     : null;
-  const isUserSpeaker = currentLine?.characterId && selectedCharacterIds.includes(currentLine.characterId);
+  const isUserSpeaker = currentLine !== null && selectedCharacterIds.includes(currentLine.characterId);
 
   // Get voice preference for current character
   const getVoiceForCharacter = (characterId: number): string | undefined => {
