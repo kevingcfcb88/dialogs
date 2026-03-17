@@ -18,7 +18,11 @@ export default function DialogSelect({ onDialogSelected, onCreateNew }: DialogSe
     setDialogs(saved);
   }, []);
 
-  const handleDelete = (id: string) => {
+  const handleDelete = (id: string, isDeletable: boolean = true) => {
+    if (!isDeletable) {
+      alert('This is a default dialog and cannot be deleted.');
+      return;
+    }
     if (confirm('Delete this dialog?')) {
       deleteDialog(id);
       setDialogs(dialogs.filter(d => d.id !== id));
@@ -77,7 +81,9 @@ export default function DialogSelect({ onDialogSelected, onCreateNew }: DialogSe
                 </button>
                 <button 
                   className="btn-danger"
-                  onClick={() => handleDelete(dialog.id)}
+                  onClick={() => handleDelete(dialog.id, dialog.isDeletable !== false)}
+                  disabled={dialog.isDeletable === false}
+                  title={dialog.isDeletable === false ? "This is a default dialog and cannot be deleted" : "Delete this dialog"}
                 >
                   Delete
                 </button>

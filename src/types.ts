@@ -31,6 +31,7 @@ export interface SavedDialog {
   scenes: SceneData[];
   lastModified: string;
   voicePreferences: VoicePreference[];
+  isDeletable?: boolean; // false for default dialogs that cannot be deleted
 }
 
 export interface RoundResult {
