@@ -41,6 +41,11 @@ export default function SceneSelector({ dialog, onScenesSelected, onBack }: Scen
   return (
     <div className="scene-selector">
       <h2>Select Scenes to Practice</h2>
+
+      <div className="scene-controls">
+        <button className="btn-tertiary" onClick={handleSelectAll}>Select All</button>
+        <button className="btn-tertiary" onClick={handleUnselectAll}>Unselect All</button>
+      </div>
       
       <div className="scenes-list">
         {dialog.scenes.map(scene => (
@@ -56,11 +61,6 @@ export default function SceneSelector({ dialog, onScenesSelected, onBack }: Scen
             </div>
           </label>
         ))}
-      </div>
-
-      <div className="scene-controls">
-        <button className="btn-tertiary" onClick={handleSelectAll}>Select All</button>
-        <button className="btn-tertiary" onClick={handleUnselectAll}>Unselect All</button>
       </div>
 
       <div className="button-group">
