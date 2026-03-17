@@ -9,9 +9,7 @@ interface SceneSelectorProps {
 }
 
 export default function SceneSelector({ dialog, onScenesSelected, onBack }: SceneSelectorProps) {
-  const [selectedIds, setSelectedIds] = useState<Set<string>>(
-    new Set(dialog.scenes.map(s => s.id))
-  );
+  const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
 
   const handleToggle = (sceneId: string) => {
     const newSelected = new Set(selectedIds);
@@ -21,6 +19,14 @@ export default function SceneSelector({ dialog, onScenesSelected, onBack }: Scen
       newSelected.add(sceneId);
     }
     setSelectedIds(newSelected);
+  };
+
+  const handleSelectAll = () => {
+    setSelectedIds(new Set(dialog.scenes.map(s => s.id)));
+  };
+
+  const handleUnselectAll = () => {
+    setSelectedIds(new Set());
   };
 
   const handleContinue = () => {
@@ -50,6 +56,11 @@ export default function SceneSelector({ dialog, onScenesSelected, onBack }: Scen
             </div>
           </label>
         ))}
+      </div>
+
+      <div className="scene-controls">
+        <button className="btn-tertiary" onClick={handleSelectAll}>Select All</button>
+        <button className="btn-tertiary" onClick={handleUnselectAll}>Unselect All</button>
       </div>
 
       <div className="button-group">
